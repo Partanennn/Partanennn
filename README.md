@@ -3,13 +3,13 @@
 - Keywords:
 # Cloud
 - AWS (AWS Certified Cloud Practitioner)
-- Azure (Underwork)
+- Azure
 
 # FRONT 
-  - Typescript (<3)
+  - Typescript
   - React
   - i18next
-  - Material-UI (MUI)
+  - Material-UI
   - HTML
   - CSS
   - Redux
@@ -21,7 +21,7 @@
   - NestJS
   - TypeORM
   - Microsoft SQL Server
-  - Postgres
+  - PostgreSQL
   - Mongoose
 # Development
   - Scrum
